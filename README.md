@@ -126,4 +126,4 @@ Detailed documentation can be found in the `docs/` directory:
 
 ## License
 
-MIT License
+MIT License# didactic-lamp
